@@ -1,4 +1,5 @@
 # Loyalty Fraud Monitor
+[![CI](https://github.com/lohe040789/loyalty-fraud-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/lohe040789/loyalty-fraud-monitor/actions/workflows/ci.yml)
 
 Pipeline reproducible en Python + SQLite para detectar patrones de fraude en un programa de fidelización (datos 100% sintéticos) y generar una cola semanal de revisión priorizada por riesgo, lista para Power BI.
 
