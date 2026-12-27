@@ -28,5 +28,5 @@ jobs:
 
       - name: Run pipeline and validate SQL analytics
         run: |
-          python src/pipeline.py
+          python -m src.pipeline
           python -c "import sqlite3; con=sqlite3.connect('fraud_monitor.db'); sql=open('sql/analytics.sql', encoding='utf-8').read(); [con.execute(q).fetchall() for q in sql.split(';') if q.strip()]; print('SQL analytics OK')"
